@@ -11,12 +11,13 @@
 #   3. Rode o workflow manualmente na aba Actions.
 name: Metrics
 
+# Dispara só manualmente até METRICS_TOKEN existir. Com o segredo ausente o
+# lowlighter/metrics falha, e um X vermelho num repo de perfil é pior que um
+# dashboard desatualizado. Depois de configurar o token, descomente o schedule.
 on:
-  schedule:
-    - cron: "0 3 * * *"   # diário, 03:00 UTC
+  # schedule:
+  #   - cron: "0 3 * * *"   # diário, 03:00 UTC
   workflow_dispatch:
-  push:
-    branches: ["main"]
 
 permissions:
   contents: write
