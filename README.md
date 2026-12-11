@@ -1,96 +1,83 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm <b>João</b></h1>
+<h3 align="center">I build the layer that makes money reconcile</h3>
 
-# João
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=miguellzzz72-source&label=Profile%20views&color=2f81f7&style=flat-square" alt="Profile views" />
+  <a href="https://github.com/miguellzzz72-source/Tract">
+    <img src="https://img.shields.io/badge/Tract-source--available-2f81f7?style=flat-square&logo=go&logoColor=white" alt="Tract" />
+  </a>
+  <a href="https://github.com/miguellzzz72-source/Tract/blob/main/LICENSE">
+    <img src="https://img.shields.io/badge/license-BSL%201.1-a371f7?style=flat-square" alt="License" />
+  </a>
+</p>
 
-**Building [Tract](https://github.com/miguellzzz72-source/Tract)** — the ledger layer for Brazilian fintechs.
+<br/>
 
-<sub>Go · PostgreSQL · double-entry accounting · reconciliation</sub>
+- 🔭 I'm currently building **[Tract](https://github.com/miguellzzz72-source/Tract)** — a double-entry ledger with reconciliation and durable workflows, self-hosted in your own PostgreSQL
+- 🌱 I'm currently learning **settlement cycles, chargeback lifecycles, and what Pix actually does between the QR code and the money**
+- 🤝 I'm looking for **design partners** — people who reconcile money by hand today and hate it
+- 👨‍💻 All of my projects are available at **[github.com/miguellzzz72-source](https://github.com/miguellzzz72-source)**
+- 💬 Ask me about **double-entry, idempotency, or why a float should never touch money**
+- 📫 How to reach me: **add your email here**
 
-</div>
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+  <a href="https://github.com/miguellzzz72-source" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="GitHub" height="32" width="32" />
+  </a>
+  <!--
+    LinkedIn, X e email: descomente e preencha quando tiver.
+    <a href="https://linkedin.com/in/SEU-PERFIL" target="_blank">
+      <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="32" width="32" />
+    </a>
+    <a href="https://x.com/SEU-HANDLE" target="_blank">
+      <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="X" height="32" width="32" />
+    </a>
+    <a href="mailto:SEU@EMAIL.com">
+      <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" alt="Email" height="32" width="32" />
+    </a>
+  -->
+</p>
 
----
+<h3 align="left">Languages and Tools:</h3>
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=go,postgres,redis,docker,python,ts,react,git,linux,bash&theme=dark" alt="Go, PostgreSQL, Redis, Docker, Python, TypeScript, React, Git, Linux, Bash" />
+  </a>
+</p>
 
-### What I'm building
+<h3 align="left">GitHub Stats:</h3>
+<p>
+  <img src="./assets/stats.svg" alt="GitHub stats" height="150" />
+  <img src="./assets/languages.svg" alt="Most used languages" height="150" />
+</p>
+<p>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=miguellzzz72-source&theme=github-dark-blue&hide_border=true&background=0D1117" alt="Commit streak" height="150" />
+</p>
+
+<br/>
+
+## What I'm building
 
 Most fintechs start with `UPDATE balance = balance + amount`. It works for six months. Then someone asks why the ledger says R$ 3,702.18 and the PSP statement says R$ 3,700.00 — and there is no way to answer.
 
-**Tract** is what I built to answer that question:
+Tract exists to answer that question. Not with a dashboard — with a mechanism:
 
-- **Double-entry core** in PostgreSQL, money as exact integers with explicit precision — never a float on the path
-- **Immutable history** enforced by a trigger that rejects `UPDATE` on transactions, sealed into a hash chain
-- **Reconciliation** that turns a difference into a named cause: ingest → match with an explanation → exception → approved adjustment → signed close
-- **Durable workflows** with a journal, leases and declared compensation — a run that fails midway compensates instead of pretending nothing happened
-- **Payment connectors** (Stripe, AbacatePay, Asaas, Pagar.me) and a **read-only MCP server** so a model can explain a balance without being able to move one
+| | |
+|---|---|
+| **Double entry** | every posting balances before the commit; money as exact integers with explicit precision |
+| **Immutable history** | a trigger rejects `UPDATE` on transactions, and a hash chain makes any escape visible |
+| **Reconciliation** | a difference becomes a named cause: match with explanation → exception → approved adjustment → signed close |
+| **Durable workflows** | journal, leases and declared compensation — a run that fails midway compensates instead of pretending it didn't happen |
+| **Connectors** | Stripe, AbacatePay, Asaas, Pagar.me — plus a read-only MCP server so a model can explain a balance without being able to move one |
 
-Source-available under BSL 1.1. Self-hosted, your data stays in your PostgreSQL.
+<br/>
 
----
+<p align="center">
+  <i>"A guarantee is only a guarantee if you can point at the mechanism."</i><br/>
+  <sub>If I can't name where it lives, it isn't real — it's a comment.</sub>
+</p>
 
-### What I care about
-
-> A guarantee is only a guarantee if you can point at the mechanism.
-
-That's the rule I hold the code to. Atomicity lives in one SQL transaction. Immutability lives in a trigger. Exactly-once lives in an idempotency key. If I can't name where it lives, it isn't real — it's a comment.
-
-The other half: **I'd rather write down what doesn't work.** Every adapter documents what it can't do, every guarantee documents its limit. A system that only describes its successes is a brochure, not infrastructure.
-
----
-
-### Stack
-
-<div align="left">
-
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-
-</div>
-
----
-
-### Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[Tract](https://github.com/miguellzzz72-source/Tract)**
-<br><sub>Go · PostgreSQL</sub>
-
-Financial infrastructure: ledger, reconciliation, durable workflows, payment connectors.
-
-`60 migrations` · `128 routes` · `4 providers` · `read-only MCP`
-
-</td>
-<td width="50%" valign="top">
-
-**[Savepoint](https://github.com/miguellzzz72-source/Savepoint)**
-<br><sub>Python</sub>
-
-A place to track the games you play, the way Letterboxd does for films.
-
-</td>
-</tr>
-</table>
-
----
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=miguellzzz72-source&show_icons=true&hide_border=true&theme=transparent&title_color=2f81f7&icon_color=2f81f7&text_color=8b949e&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miguellzzz72-source&layout=compact&hide_border=true&theme=transparent&title_color=2f81f7&text_color=8b949e&langs_count=6" alt="Top languages" />
-
-</div>
-
----
-
-<div align="center">
-<sub>
-Open to conversations with people who operate money — reconciliation, settlement, ledgers.<br>
-If a difference between your ledger and your PSP keeps you up at night, I'd like to hear about it.
-</sub>
-</div>
+<p align="center">
+  <sub>Open to conversations with people who operate money. If a difference between your ledger and your PSP keeps you up at night, I'd like to hear about it.</sub>
+</p>
