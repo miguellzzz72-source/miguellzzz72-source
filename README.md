@@ -1,12 +1,6 @@
-<div align="center">
-
-<img src="https://github.com/miguellzzz72-source.png" width="110" alt="João" />
-
-### João
-
-<sub>Infrastructure that explains itself</sub>
-
-</div>
+<p align="center">
+  <img src="./assets/header.svg" alt="João — Infrastructure that explains itself" width="100%" />
+</p>
 
 <br />
 
