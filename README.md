@@ -10,13 +10,13 @@
 
 <br />
 
-I build systems whose job is to tell you **why** something went wrong, not just that it did: a ledger that reconciles payments, a map of what depends on what in a network, and a game builder that turns a sentence into something you can play. Mostly Rust and Go, with TypeScript where the browser demands it.
+I build systems whose job is to tell you **why** something went wrong, not just that it did: a ledger that reconciles payments, a map of what depends on what in a network, an observability toolkit that traces and evaluates AI workflows, and a game builder that turns a sentence into something you can play. Mostly Rust and Go, with Python and TypeScript where the ecosystem or browser demands it.
 
 **About me**
 
 - 🔨 Building **Tract**: double-entry ledger, reconciliation and durable workflows. Go + PostgreSQL, `60` migrations, `128` routes, `4` payment providers
 - 🦀 Building **wayline**: dependency discovery, blast-radius analysis and explainable diagnosis for DNS and infrastructure. Rust + Svelte
-- 🛰️ Also building **Vantor**: monitoring, evaluation and observability for AI applications. Rust (private)
+- 🛰️ Building **Vantor**: drift detection, OpenTelemetry tracing, and evaluation for AI applications. Rust + Python (PyO3) + PostgreSQL
 - 🎮 Also building **Builder.ai**: describe a game in your own words, an agent writes it and you play it. Next.js, Trigger.dev, Anthropic
 - 🧮 Money is `big.Int` with explicit precision. Never a float, anywhere on the path
 - 🤝 Looking for design partners: people who reconcile payments by hand today and hate it
@@ -50,8 +50,8 @@ I build systems whose job is to tell you **why** something went wrong, not just 
 | | |
 | :--- | :--- |
 | **[Tract](https://github.com/miguellzzz72-source/Tract)** | Ledger, reconciliation and durable workflows for fintechs. Go + PostgreSQL, BSL 1.1 |
-| **[wayline](https://github.com/miguellzzz72-source/wayline)** | Dependency discovery, blast radius and incident correlation for DNS and infrastructure. Rust |
-| **Vantor** (private) | Monitoring, evaluation and observability for AI applications. Rust |
+| **[wayline](https://github.com/miguellzzz72-source/wayline)** | Dependency discovery, blast radius and incident correlation for DNS and infrastructure. Rust + Svelte, Apache-2.0 / MIT |
+| **[Vantor](https://github.com/miguellzzz72-source/vantor)** | Observability, drift detection, tracing and evaluation for AI applications. Rust + Python, MIT |
 | **[Builder.ai](https://github.com/miguellzzz72-source/Builder.ai)** | Describe a game and play it. AI agents write and run the code. TypeScript |
 | **[Savepoint](https://github.com/miguellzzz72-source/Savepoint)** | A place to track the games you play, the way Letterboxd does for films. Python |
 
@@ -59,7 +59,7 @@ I build systems whose job is to tell you **why** something went wrong, not just 
 
 ### A note on commit history
 
-Some of this work started privately before this account existed. In December 2026 I moved it into public repositories. The earlier history of Tract and Builder.ai is preserved, with its original commit dates, in the `Tract-archive` and `Builder.ai-archive` repositories. [wayline was built mostly in December 2026, which accounts for the spike in commits that month.]
+Some of this work started privately before this account existed. In December 2026 I moved it into public repositories. The earlier history of Tract and Builder.ai is preserved, with its original commit dates, in the `Tract-archive` and `Builder.ai-archive` repositories, while Vantor's commit history from 2024–2026 is preserved directly in the public `vantor` repository. Wayline was built mostly in December 2026, which accounts for the spike in commits that month.
 
 <br />
 
