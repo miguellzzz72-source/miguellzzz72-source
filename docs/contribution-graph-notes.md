@@ -18,6 +18,17 @@ The year selector only lists years since the account was created. Backdated comm
 
 The activity feed groups push events by month. A single month can show a large number of commits when a repository history is imported or rewritten, even if the commits were authored across a longer period.
 
+## FAQ
+
+**Why do two browsers show different totals?**  
+A signed-out visitor sees public contributions only. The account owner also sees private contributions.
+
+**Why does a month show thousands of commits?**  
+A repository history imported or rewritten in that month can produce a large grouped activity entry. The calendar still uses each commit's author date.
+
+**Why is an older year missing?**  
+The selector only offers years from the account creation year onward, even when backdated commits exist.
+
 ## Verifying a profile
 
 For a quick sanity check, compare:
