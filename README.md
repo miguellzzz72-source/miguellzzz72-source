@@ -16,6 +16,7 @@ I build systems whose job is to tell you **why** something went wrong, not just 
 
 - 🔨 Building **Tract**: double-entry ledger, reconciliation and durable workflows. Go + PostgreSQL, `60` migrations, `128` routes, `4` payment providers
 - 🦀 Building **wayline**: dependency discovery, blast-radius analysis and explainable diagnosis for DNS and infrastructure. Rust + Svelte
+- 🛰️ Also building **Vantor**: monitoring, evaluation and observability for AI applications. Rust (private)
 - 🎮 Also building **Builder.ai**: describe a game in your own words, an agent writes it and you play it. Next.js, Trigger.dev, Anthropic
 - 🧮 Money is `big.Int` with explicit precision. Never a float, anywhere on the path
 - 🤝 Looking for design partners: people who reconcile payments by hand today and hate it
@@ -33,7 +34,7 @@ I build systems whose job is to tell you **why** something went wrong, not just 
 
 <table>
 <tr>
-<td><img src="./assets/stats.svg" alt="GitHub stats" height="150" /></td>
+<td><img src="./assets/stats.svg" alt="GitHub stats" height="175" /></td>
 <td><img src="./assets/languages.svg" alt="Most used languages" height="150" /></td>
 </tr>
 </table>
@@ -50,6 +51,7 @@ I build systems whose job is to tell you **why** something went wrong, not just 
 | :--- | :--- |
 | **[Tract](https://github.com/miguellzzz72-source/Tract)** | Ledger, reconciliation and durable workflows for fintechs. Go + PostgreSQL, BSL 1.1 |
 | **[wayline](https://github.com/miguellzzz72-source/wayline)** | Dependency discovery, blast radius and incident correlation for DNS and infrastructure. Rust |
+| **Vantor** (private) | Monitoring, evaluation and observability for AI applications. Rust |
 | **[Builder.ai](https://github.com/miguellzzz72-source/Builder.ai)** | Describe a game and play it. AI agents write and run the code. TypeScript |
 | **[Savepoint](https://github.com/miguellzzz72-source/Savepoint)** | A place to track the games you play, the way Letterboxd does for films. Python |
 

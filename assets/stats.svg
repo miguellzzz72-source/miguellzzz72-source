@@ -1,11 +1,14 @@
-<svg width="495" height="205" viewBox="0 0 495 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub stats">
+<svg width="495" height="239" viewBox="0 0 495 239" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub stats">
   <defs>
     <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#2f81f7"/><stop offset="1" stop-color="#a371f7"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="494" height="204" rx="8" fill="#0d1117" stroke="#30363d"/>
+  <rect x="0.5" y="0.5" width="494" height="238" rx="8" fill="#0d1117" stroke="#30363d"/>
   <text x="32" y="46" fill="url(#g)" font-size="16" font-weight="700" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">João's GitHub Stats</text>
   <line x1="32" y1="62" x2="463" y2="62" stroke="#30363d"/>
-  <text x="32" y="100" fill="#8b949e" font-size="13">Commits pushed</text><text x="463" y="100" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">3118</text><text x="32" y="134" fill="#8b949e" font-size="13">Public repositories</text><text x="463" y="134" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">5</text><text x="32" y="168" fill="#8b949e" font-size="13">Building since</text><text x="463" y="168" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">2022</text>
+  <text x="32" y="100" fill="#8b949e" font-size="13">Commits pushed</text><text x="463" y="100" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">6,079</text>
+  <text x="32" y="134" fill="#8b949e" font-size="13">Public repositories</text><text x="463" y="134" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">5</text>
+  <text x="32" y="168" fill="#8b949e" font-size="13">Private repositories</text><text x="463" y="168" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">4</text>
+  <text x="32" y="202" fill="#8b949e" font-size="13">Building since</text><text x="463" y="202" fill="#e6edf3" font-size="13" font-weight="600" text-anchor="end">2022</text>
 </svg>
