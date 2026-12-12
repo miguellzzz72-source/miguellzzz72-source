@@ -57,7 +57,7 @@ I build systems whose job is to tell you **why** something went wrong, not just 
 
 ### A note on commit history
 
-I started building these projects in 2023, in private repositories. In December 2026 I moved them to this account, so most of the commit dates here reflect the move rather than when the work was originally done. The earlier history of Tract and Builder.ai is preserved in the `Tract-archive` and `Builder.ai-archive` repositories.
+Some of this work started privately before this account existed. In December 2026 I moved it into my public repositories, so many commit dates here reflect the move rather than when the work was originally done. The earlier history of Tract and Builder.ai is kept in the `Tract-archive` and `Builder.ai-archive` repositories.
 
 <br />
 
