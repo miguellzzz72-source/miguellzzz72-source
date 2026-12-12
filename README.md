@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./assets/header.svg" alt="João — Infrastructure that explains itself" width="100%" />
-</p>
 
 <br />
 
