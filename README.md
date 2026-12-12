@@ -57,7 +57,7 @@ I build systems whose job is to tell you **why** something went wrong, not just 
 
 ### A note on commit history
 
-Some of this work started privately before this account existed. In December 2026 I moved it into my public repositories, so many commit dates here reflect the move rather than when the work was originally done. The earlier history of Tract and Builder.ai is kept in the `Tract-archive` and `Builder.ai-archive` repositories.
+Some of this work started privately before this account existed. In December 2026 I moved it into public repositories. The earlier history of Tract and Builder.ai is preserved, with its original commit dates, in the `Tract-archive` and `Builder.ai-archive` repositories. [wayline was built mostly in December 2026, which accounts for the spike in commits that month.]
 
 <br />
 
