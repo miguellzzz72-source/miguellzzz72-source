@@ -38,6 +38,12 @@ I build systems whose job is to tell you **why** something went wrong, not just 
 </tr>
 </table>
 
+**Contribution history**
+
+<p align="center">
+  <img src="./assets/contributions.svg" alt="Contribution heatmaps from 2022 to 2026" width="100%" />
+</p>
+
 **Projects**
 
 | | |
