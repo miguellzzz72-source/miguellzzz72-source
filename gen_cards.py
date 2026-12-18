@@ -141,7 +141,50 @@ def gather():
     }
 
 
+LEVEL_NAMES = ("NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE")
+
+
+def gather_contributions_public():
+    """Sem token: lê o calendário público de contribuições da página do usuário.
+
+    A API GraphQL exige autenticação mesmo para dados públicos. O HTML de
+    /users/<login>/contributions traz as mesmas células (dia, nível e total do
+    ano), então o card continua atualizando sem token.
+    """
+    years_data = []
+    for year in CONTRIBUTION_YEARS:
+        url = (
+            f"https://github.com/users/{USER}/contributions"
+            f"?from={year}-01-01&to={year}-12-31"
+        )
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(req, timeout=40) as r:
+            html = r.read().decode("utf-8")
+        days = {}
+        for tag in re.findall(r'<td[^>]*data-date="[^"]+"[^>]*>', html):
+            date = re.search(r'data-date="([\d-]+)"', tag)
+            level = re.search(r'data-level="(\d)"', tag)
+            ident = re.search(r'id="contribution-day-component-(\d+)-(\d+)"', tag)
+            if date and level and ident:
+                days[(int(ident.group(1)), int(ident.group(2)))] = LEVEL_NAMES[int(level.group(1))]
+        weeks = [
+            {"contributionDays": [
+                {"weekday": wd, "contributionLevel": days[(wd, week)]}
+                for wd in range(7) if (wd, week) in days
+            ]}
+            for week in range(max(w for _, w in days) + 1)
+        ]
+        total = re.search(r"([\d,]+)\s+contributions?\s+in\s+\d{4}", html)
+        years_data.append((year, {
+            "totalContributions": int(total.group(1).replace(",", "")) if total else 0,
+            "weeks": weeks,
+        }))
+    return years_data
+
+
 def gather_contributions():
+    if not (os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")):
+        return gather_contributions_public()
     years_data = []
     for year in CONTRIBUTION_YEARS:
         query = f'''
@@ -301,7 +344,7 @@ def main():
     for name, size in list(d["langs"].items())[:6]:
         print(f"  {name:10} {size/total_pct(d)*100:5.1f}%")
 
-    if os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN"):
+    try:
         years_data = gather_contributions()
         (OUT / "contributions.svg").write_text(
             contributions_svg(years_data), encoding="utf-8"
@@ -309,6 +352,8 @@ def main():
         print("contributions.svg gerado")
         for year, cal in years_data:
             print(f"  {year}: {cal['totalContributions']:,}")
+    except Exception as exc:  # rede fora do ar não pode derrubar os outros cards
+        print(f"contributions.svg não atualizado: {exc}")
 
 
 if __name__ == "__main__":
