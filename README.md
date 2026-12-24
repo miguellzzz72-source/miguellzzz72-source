@@ -26,20 +26,20 @@ lately that means **durable execution, evaluation infra, observability and payme
 <a href="https://github.com/miguellzzz72-source/Aegon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-aegon-dark.svg"><img src="assets/work-aegon-light.svg" width="49%" alt="Aegon — evaluation infrastructure for Physical AI"></picture></a>&nbsp;
 <a href="https://github.com/miguellzzz72-source/vantor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-vantor-dark.svg"><img src="assets/work-vantor-light.svg" width="49%" alt="Vantor — observability and evaluation for AI apps"></picture></a>
 
-<sub>also shipped: [aegon-robots](https://github.com/miguellzzz72-source/aegon-robots) (go, agpl-3.0) · [Velibri](https://github.com/miguellzzz72-source/Velibri) (c, apache-2.0) · [wayline](https://github.com/miguellzzz72-source/wayline) (rust + svelte, apache-2.0) · [Savepoint](https://github.com/miguellzzz72-source/Savepoint) (python).</sub>
+<sub>also shipped: [aegon-robots](https://github.com/miguellzzz72-source/aegon-robots) (go, agpl-3.0) · [wayline](https://github.com/miguellzzz72-source/wayline) (rust + svelte, apache-2.0) · [Savepoint](https://github.com/miguellzzz72-source/Savepoint) (python) · [miguellzzz72-source.github.io](https://miguellzzz72-source.github.io) (bilingual portfolio, static).</sub>
 
 <br/>
 
 ### stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="stack — Rust, Go, TypeScript, Python, C, Java, Svelte, HTML, REST, WebRTC, PostgreSQL, Redis, SQLite, gRPC, Docker, Linux, Git, GitHub Actions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="stack — Go, Rust, Python, TypeScript, C, Java, Svelte, HTML, REST, WebRTC, PostgreSQL, Redis, SQLite, gRPC, Docker, Linux, Git, GitHub Actions"></picture>
 
 <br/>
 
 ### by the numbers
 
-<a href="https://github.com/miguellzzz72-source?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="49%" alt="João's GitHub stats — 6,119 commits, 6 public repos, 3 private repos, building since 2022"></picture></a>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="49%" alt="Most used languages — Rust, Go, TypeScript, Python, Svelte, HTML"></picture>
+<a href="https://github.com/miguellzzz72-source?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="49%" alt="João's GitHub stats — 14,849 commits, 9 public repos, 6 followers, contributions since 2022"></picture></a>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="49%" alt="Most used languages — Go, Rust, Python, TypeScript, HTML, Svelte"></picture>
 
 <br/>
 

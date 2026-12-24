@@ -16,6 +16,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const ASSETS = path.join(ROOT, "assets");
 const logos = JSON.parse(fs.readFileSync(path.join(ROOT, "scripts", "logos.json"), "utf8"));
 const contribGrid = JSON.parse(fs.readFileSync(path.join(ROOT, "scripts", "contributions-data.json"), "utf8"));
+const contribTotals = JSON.parse(fs.readFileSync(path.join(ROOT, "scripts", "contributions-totals.json"), "utf8"));
 
 const WORD = "JOÃO";
 const CAPTION = "applied ai & llm systems · brazil";
@@ -226,7 +227,7 @@ const CUSTOM_LOGOS = {
 };
 
 const STACK_ROWS = [
-  ["languages", ["Rust", "Go", "TypeScript", "Python", "C", "Java"]],
+  ["languages", ["Go", "Rust", "Python", "TypeScript", "C", "Java"]],
   ["frontend & protocols", ["Svelte", "HTML", "REST", "WebRTC"]],
   ["backend & data", ["PostgreSQL", "Redis", "SQLite", "gRPC"]],
   ["infra & tools", ["Docker", "Linux", "Git", "GitHub Actions"]],
@@ -258,17 +259,17 @@ ${baseStyle(T)}
  * ------------------------------------------------------------------ */
 function buildStats(T) {
   const rows = [
-    ["commits pushed", "6,119"],
-    ["public repositories", "6"],
-    ["private repositories", "3"],
-    ["building since", "2022"],
+    ["commits pushed", "14,849"],
+    ["public repositories", "9"],
+    ["followers", "6"],
+    ["contributions since", "2022"],
   ];
   let body = "";
   rows.forEach(([k, v], i) => {
     const y = 76 + i * 32;
     body += `<text x="24" y="${y}" font-size="13" style="fill:${T.muted}">${esc(k)}</text><text x="436" y="${y}" font-size="13" font-weight="600" text-anchor="end">${esc(v)}</text>`;
   });
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200" role="img" aria-label="João's GitHub stats: 6119 commits, 6 public repos, 3 private repos, building since 2022">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200" role="img" aria-label="João's GitHub stats: 14849 commits, 9 public repos, 6 followers, contributions since 2022">
 ${baseStyle(T)}
 <rect x=".5" y=".5" width="459" height="199" rx="12" fill="${T.bg}" stroke="${T.border}"/>
 <text x="24" y="35" class="m">by the numbers</text>
@@ -278,17 +279,17 @@ ${body}
 }
 
 const LANGS = [
-  ["Rust", "56.4%", "#dea584"],
-  ["Go", "16.0%", "#00ADD8"],
-  ["TypeScript", "9.2%", "#3178c6"],
-  ["Python", "8.1%", "#3572A5"],
-  ["Svelte", "3.2%", "#ff3e00"],
-  ["HTML", "2.2%", "#e34c26"],
+  ["Go", "35.2%", "#00ADD8"],
+  ["Rust", "33.0%", "#dea584"],
+  ["Python", "19.6%", "#3572A5"],
+  ["TypeScript", "4.8%", "#3178c6"],
+  ["HTML", "2.3%", "#e34c26"],
+  ["Svelte", "1.9%", "#ff3e00"],
 ];
 
 function buildLanguages(T) {
   // explicit share widths summing to 412
-  const widths = [232.4, 65.9, 37.9, 33.4, 13.2, 9.2];
+  const widths = [145.0, 135.9, 80.8, 19.8, 9.5, 7.9];
   let barRects = "";
   let bx = 24;
   LANGS.forEach(([, , color], i) => {
@@ -300,7 +301,7 @@ function buildLanguages(T) {
     const lx = 24 + col * 212, ly = 116 + row * 26;
     return `<circle cx="${lx + 4}" cy="${ly - 4}" r="4" fill="${color}"/><text x="${lx + 15}" y="${ly}" font-size="12" style="fill:${T.muted}">${esc(name)}</text><text x="${lx + 190}" y="${ly}" font-size="12" font-weight="600" text-anchor="end">${pct}</text>`;
   }).join("");
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200" role="img" aria-label="Most used languages: Rust 56.4%, Go 16.0%, TypeScript 9.2%, Python 8.1%, Svelte 3.2%, HTML 2.2%">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200" role="img" aria-label="Most used languages: Go 35.2%, Rust 33.0%, Python 19.6%, TypeScript 4.8%, HTML 2.3%, Svelte 1.9%">
 ${baseStyle(T)}
 <defs><clipPath id="bar"><rect x="24" y="72" width="412" height="12" rx="6"/></clipPath></defs>
 <rect x=".5" y=".5" width="459" height="199" rx="12" fill="${T.bg}" stroke="${T.border}"/>
@@ -315,20 +316,17 @@ ${legend}
 /* ------------------------------------------------------------------ *
  * 5. Real contribution heatmaps 2022–2026
  * ------------------------------------------------------------------ */
-const YEARS = [
-  { year: 2022, total: "65" },
-  { year: 2023, total: "31" },
-  { year: 2024, total: "862" },
-  { year: 2025, total: "2,302" },
-  { year: 2026, total: "9,168" },
-];
+const YEARS = [2022, 2023, 2024, 2025, 2026].map((year) => ({
+  year,
+  total: contribTotals[year].toLocaleString("en-US"),
+}));
 
 function buildContributions(T) {
   const CELL = 10, GAP = 2, PITCH = CELL + GAP, LEFT = 128, TOP = 96, ROW_H = 92;
   const W = 1000, H = TOP + 5 * ROW_H + 42;
   const months = [[0, "Jan"], [13, "Apr"], [26, "Jul"], [39, "Oct"]]
     .map(([c, m]) => `<text x="${LEFT + c * PITCH}" y="78" class="m">${m}</text>`).join("");
-  let out = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Contribution history from 2022 to 2026: 65, 31, 862, 2,302 and 9,168 contributions">
+  let out = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Contribution history from 2022 to 2026: ${YEARS.map((y) => y.total).join(", ")} contributions">
 ${baseStyle(T)}
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="12" fill="${T.bg}" stroke="${T.border}"/>
 <text x="24" y="38" font-size="20" font-weight="600" letter-spacing="-.3">contribution history</text>
