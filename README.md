@@ -38,7 +38,7 @@ lately that means **durable execution, evaluation infra, observability and payme
 
 ### by the numbers
 
-<a href="https://github.com/miguellzzz72-source?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="49%" alt="João's GitHub stats — 14,849 commits, 9 public repos, 6 followers, contributions since 2022"></picture></a>&nbsp;
+<a href="https://github.com/miguellzzz72-source?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="49%" alt="João's GitHub stats — 10,245 contributions in the last 12 months, 10 stars, 9 public repos, 6 followers"></picture></a>&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="49%" alt="Most used languages — Go, Rust, Python, TypeScript, HTML, Svelte"></picture>
 
 <br/>
@@ -57,7 +57,7 @@ Some of this work started privately before this account existed. In December 202
 
 ### get in touch
 
-[website](https://miguellzzz72-source.github.io) &nbsp;·&nbsp; [x / @joao13377](https://x.com/joao13377) &nbsp;·&nbsp; [tiktok](https://www.tiktok.com/@userrr13375) &nbsp;·&nbsp; [github](https://github.com/miguellzzz72-source)
+[portfolio](https://miguellzzz72-source.github.io) &nbsp;·&nbsp; [x / @joao13377](https://x.com/joao13377) &nbsp;·&nbsp; [tiktok](https://www.tiktok.com/@userrr13375) &nbsp;·&nbsp; [github](https://github.com/miguellzzz72-source)
 
 <br/>
 

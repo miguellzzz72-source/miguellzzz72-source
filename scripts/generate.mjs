@@ -259,17 +259,17 @@ ${baseStyle(T)}
  * ------------------------------------------------------------------ */
 function buildStats(T) {
   const rows = [
-    ["commits pushed", "14,849"],
+    ["contributions (12 months)", "10,245"],
+    ["stars earned", "10"],
     ["public repositories", "9"],
     ["followers", "6"],
-    ["contributions since", "2022"],
   ];
   let body = "";
   rows.forEach(([k, v], i) => {
     const y = 76 + i * 32;
     body += `<text x="24" y="${y}" font-size="13" style="fill:${T.muted}">${esc(k)}</text><text x="436" y="${y}" font-size="13" font-weight="600" text-anchor="end">${esc(v)}</text>`;
   });
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200" role="img" aria-label="João's GitHub stats: 14849 commits, 9 public repos, 6 followers, contributions since 2022">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200" role="img" aria-label="João's GitHub stats: 10245 contributions in the last 12 months, 10 stars, 9 public repos, 6 followers">
 ${baseStyle(T)}
 <rect x=".5" y=".5" width="459" height="199" rx="12" fill="${T.bg}" stroke="${T.border}"/>
 <text x="24" y="35" class="m">by the numbers</text>
