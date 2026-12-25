@@ -26,20 +26,20 @@ lately that means **durable execution, evaluation infra, observability and payme
 <a href="https://github.com/miguellzzz72-source/Aegon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-aegon-dark.svg"><img src="assets/work-aegon-light.svg" width="49%" alt="Aegon — evaluation infrastructure for Physical AI"></picture></a>&nbsp;
 <a href="https://github.com/miguellzzz72-source/vantor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-vantor-dark.svg"><img src="assets/work-vantor-light.svg" width="49%" alt="Vantor — observability and evaluation for AI apps"></picture></a>
 
-<sub>also shipped: [aegon-robots](https://github.com/miguellzzz72-source/aegon-robots) (go, agpl-3.0) · [wayline](https://github.com/miguellzzz72-source/wayline) (rust + svelte, apache-2.0) · [Savepoint](https://github.com/miguellzzz72-source/Savepoint) (python) · [miguellzzz72-source.github.io](https://miguellzzz72-source.github.io) (bilingual portfolio, static).</sub>
+<sub>also shipped: [wayline](https://github.com/miguellzzz72-source/wayline) (rust + svelte, apache-2.0) · [Savepoint](https://github.com/miguellzzz72-source/Savepoint) (python) · [miguellzzz72-source.github.io](https://miguellzzz72-source.github.io) (bilingual portfolio, static).</sub>
 
 <br/>
 
 ### stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="stack — Go, Rust, Python, TypeScript, C, Java, Svelte, HTML, REST, WebRTC, PostgreSQL, Redis, SQLite, gRPC, Docker, Linux, Git, GitHub Actions"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="stack — Rust, Python, Go, TypeScript, C, Java, Svelte, HTML, REST, WebRTC, PostgreSQL, Redis, SQLite, gRPC, Docker, Linux, Git, GitHub Actions"></picture>
 
 <br/>
 
 ### by the numbers
 
-<a href="https://github.com/miguellzzz72-source?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="49%" alt="João's GitHub stats — 10,245 contributions in the last 12 months, 10 stars, 9 public repos, 6 followers"></picture></a>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="49%" alt="Most used languages — Go, Rust, Python, TypeScript, HTML, Svelte"></picture>
+<a href="https://github.com/miguellzzz72-source?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="49%" alt="João's GitHub stats — 7,264 contributions in the last 12 months, 10 stars, 8 public repos, 6 followers"></picture></a>&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="49%" alt="Most used languages — Rust, Python, Go, TypeScript, HTML, Svelte"></picture>
 
 <br/>
 

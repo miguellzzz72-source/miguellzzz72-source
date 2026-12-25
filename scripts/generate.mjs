@@ -227,7 +227,7 @@ const CUSTOM_LOGOS = {
 };
 
 const STACK_ROWS = [
-  ["languages", ["Go", "Rust", "Python", "TypeScript", "C", "Java"]],
+  ["languages", ["Rust", "Python", "Go", "TypeScript", "C", "Java"]],
   ["frontend & protocols", ["Svelte", "HTML", "REST", "WebRTC"]],
   ["backend & data", ["PostgreSQL", "Redis", "SQLite", "gRPC"]],
   ["infra & tools", ["Docker", "Linux", "Git", "GitHub Actions"]],
@@ -259,9 +259,9 @@ ${baseStyle(T)}
  * ------------------------------------------------------------------ */
 function buildStats(T) {
   const rows = [
-    ["contributions (12 months)", "10,245"],
+    ["contributions (12 months)", "7,264"],
     ["stars earned", "10"],
-    ["public repositories", "9"],
+    ["public repositories", "8"],
     ["followers", "6"],
   ];
   let body = "";
@@ -269,7 +269,7 @@ function buildStats(T) {
     const y = 76 + i * 32;
     body += `<text x="24" y="${y}" font-size="13" style="fill:${T.muted}">${esc(k)}</text><text x="436" y="${y}" font-size="13" font-weight="600" text-anchor="end">${esc(v)}</text>`;
   });
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200" role="img" aria-label="João's GitHub stats: 10245 contributions in the last 12 months, 10 stars, 9 public repos, 6 followers">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200" role="img" aria-label="João's GitHub stats: 7264 contributions in the last 12 months, 10 stars, 8 public repos, 6 followers">
 ${baseStyle(T)}
 <rect x=".5" y=".5" width="459" height="199" rx="12" fill="${T.bg}" stroke="${T.border}"/>
 <text x="24" y="35" class="m">by the numbers</text>
@@ -279,17 +279,17 @@ ${body}
 }
 
 const LANGS = [
-  ["Go", "35.2%", "#00ADD8"],
-  ["Rust", "33.0%", "#dea584"],
-  ["Python", "19.6%", "#3572A5"],
-  ["TypeScript", "4.8%", "#3178c6"],
-  ["HTML", "2.3%", "#e34c26"],
-  ["Svelte", "1.9%", "#ff3e00"],
+  ["Rust", "44.3%", "#dea584"],
+  ["Python", "26.2%", "#3572A5"],
+  ["Go", "13.3%", "#00ADD8"],
+  ["TypeScript", "6.4%", "#3178c6"],
+  ["HTML", "3.1%", "#e34c26"],
+  ["Svelte", "2.5%", "#ff3e00"],
 ];
 
 function buildLanguages(T) {
   // explicit share widths summing to 412
-  const widths = [145.0, 135.9, 80.8, 19.8, 9.5, 7.9];
+  const widths = [182.5, 107.9, 54.8, 26.4, 12.8, 10.3];
   let barRects = "";
   let bx = 24;
   LANGS.forEach(([, , color], i) => {
@@ -301,7 +301,7 @@ function buildLanguages(T) {
     const lx = 24 + col * 212, ly = 116 + row * 26;
     return `<circle cx="${lx + 4}" cy="${ly - 4}" r="4" fill="${color}"/><text x="${lx + 15}" y="${ly}" font-size="12" style="fill:${T.muted}">${esc(name)}</text><text x="${lx + 190}" y="${ly}" font-size="12" font-weight="600" text-anchor="end">${pct}</text>`;
   }).join("");
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200" role="img" aria-label="Most used languages: Go 35.2%, Rust 33.0%, Python 19.6%, TypeScript 4.8%, HTML 2.3%, Svelte 1.9%">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200" role="img" aria-label="Most used languages: Rust 44.3%, Python 26.2%, Go 13.3%, TypeScript 6.4%, HTML 3.1%, Svelte 2.5%">
 ${baseStyle(T)}
 <defs><clipPath id="bar"><rect x="24" y="72" width="412" height="12" rx="6"/></clipPath></defs>
 <rect x=".5" y=".5" width="459" height="199" rx="12" fill="${T.bg}" stroke="${T.border}"/>
