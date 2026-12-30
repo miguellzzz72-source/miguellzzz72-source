@@ -164,10 +164,10 @@ ${legend}
  * ------------------------------------------------------------------ */
 const WORK = [
   {
-    slug: "crawlos", num: "01", title: "CrawlOS",
-    lines: ["Durable execution for Python — checkpointed", "steps, replay after crash, queues and cron."],
-    tags: ["Python", "PostgreSQL", "SQLite", "MIT"],
-    label: "CrawlOS — durable execution for Python",
+    slug: "wayline", num: "01", title: "wayline",
+    lines: ["Network dependency intelligence — DNS graph,", "blast radius and evidence-first diagnosis."],
+    tags: ["Rust", "Svelte", "Apache-2.0"],
+    label: "wayline — network dependency intelligence",
   },
   {
     slug: "tract", num: "02", title: "Tract",

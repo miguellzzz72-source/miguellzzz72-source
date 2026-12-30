@@ -9,7 +9,7 @@
 
 i'm a **systems engineer** from conceição, mg, brazil, working on **applied ai & llm systems** — and the unglamorous infrastructure that makes them actually trustworthy in production.
 
-lately that means **durable execution, evaluation infra, observability and payment ledgers**: [CrawlOS](https://github.com/miguellzzz72-source/CrawlOS), [Aegon](https://github.com/miguellzzz72-source/Aegon), [Vantor](https://github.com/miguellzzz72-source/vantor) and [Tract](https://github.com/miguellzzz72-source/Tract) — all open source.
+lately that means **network dependency intelligence, evaluation infra, observability and payment ledgers**: [wayline](https://github.com/miguellzzz72-source/wayline), [Aegon](https://github.com/miguellzzz72-source/Aegon), [Vantor](https://github.com/miguellzzz72-source/vantor) and [Tract](https://github.com/miguellzzz72-source/Tract) — all open source.
 
 - **infrastructure that survives failure** — checkpointed steps, replay after crash, exactly-once events. the boring parts that decide if a system is real.
 - **full ownership** — schema, api, client, deploy. rust, go, c and python all the way down.
@@ -20,13 +20,13 @@ lately that means **durable execution, evaluation infra, observability and payme
 
 ### selected work
 
-<a href="https://github.com/miguellzzz72-source/CrawlOS"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-crawlos-dark.svg"><img src="assets/work-crawlos-light.svg" width="49%" alt="CrawlOS — durable execution for Python"></picture></a>&nbsp;
+<a href="https://github.com/miguellzzz72-source/wayline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-wayline-dark.svg"><img src="assets/work-wayline-light.svg" width="49%" alt="wayline — network dependency intelligence"></picture></a>&nbsp;
 <a href="https://github.com/miguellzzz72-source/Tract"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-tract-dark.svg"><img src="assets/work-tract-light.svg" width="49%" alt="Tract — ledger and reconciliation for PSPs"></picture></a>
 
 <a href="https://github.com/miguellzzz72-source/Aegon"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-aegon-dark.svg"><img src="assets/work-aegon-light.svg" width="49%" alt="Aegon — evaluation infrastructure for Physical AI"></picture></a>&nbsp;
 <a href="https://github.com/miguellzzz72-source/vantor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/work-vantor-dark.svg"><img src="assets/work-vantor-light.svg" width="49%" alt="Vantor — observability and evaluation for AI apps"></picture></a>
 
-<sub>also shipped: [wayline](https://github.com/miguellzzz72-source/wayline) (rust + svelte, apache-2.0) · [Savepoint](https://github.com/miguellzzz72-source/Savepoint) (python) · [miguellzzz72-source.github.io](https://miguellzzz72-source.github.io) (bilingual portfolio, static).</sub>
+<sub>also shipped: [Savepoint](https://github.com/miguellzzz72-source/Savepoint) (python) · [miguellzzz72-source.github.io](https://miguellzzz72-source.github.io) (bilingual portfolio, static).</sub>
 
 <br/>
 
